@@ -1,13 +1,13 @@
 
 [submodule "NDSL"]
 	path = NDSL
-	url = https://github.com/NOAA-GFDL/NDSL.git
-	branch = develop
+	url = https://github.com/twicki/NDSL.git
+	branch = BREAKING_remove_quanitydata
 [submodule "pyFV3"]
 	path = pyFV3
-	url = https://github.com/NOAA-GFDL/pyFV3.git
-	branch = develop
+	url = https://github.com/twicki/pyFV3.git
+	branch = rename_basic_operations
 [submodule "pySHiELD"]
 	path = pySHiELD
-	url = https://github.com/NOAA-GFDL/pySHiELD.git
-	branch = develop
+	url = https://github.com/twicki/pySHiELD.git
+	branch = update_basic_stencils
